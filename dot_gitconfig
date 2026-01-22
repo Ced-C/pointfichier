@@ -1,0 +1,7 @@
+[user]
+	email = cedc.git.4xjor@8alias.com
+	name = Cèd’C
+[safe]
+	directory = /home/cedc/AppData/Notes/Obsidian_history
+[gpg]
+	format = ssh
