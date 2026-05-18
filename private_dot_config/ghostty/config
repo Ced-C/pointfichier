@@ -60,3 +60,7 @@ keybind = alt+shift+l=new_split:left
 keybind = alt+shift+r=new_split:down
 keybind = alt+shift+t=new_split:up
 keybind = alt+shift+i=new_split:right
+
+# misc
+# avoid problem when run with root
+shell-integration-features = sudo, ssh-terminfo, ssh-env
